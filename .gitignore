@@ -1,0 +1,41 @@
+# OS / editor cruft
+
+.DS_Store
+*.swp
+*.swo
+.idea/
+.vscode/
+
+# Python cache
+
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+
+.venv/
+venv/
+env/
+
+# Databases & vectors
+
+*.db
+*.sqlite
+vectors/
+**/vectors/
+
+# Logs & captured traffic (these MAY contain secrets!)
+
+logs/
+**/logs/
+*.log
+*.jsonl
+ai-logs/
+**/ai-logs/
+mitmproxy/
+
+# Backup files
+
+*~
+*.bak
